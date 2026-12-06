@@ -146,13 +146,13 @@ body {
 }
 
 a {
-  color: #1772d0;
+  color: #CC5500;
   text-decoration: none;
 }
 
 a:focus,
 a:hover {
-  color: #f09228;
+  color: #9a3a00;
   text-decoration: none;
 }
 
